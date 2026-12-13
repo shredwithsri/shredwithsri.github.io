@@ -99,7 +99,7 @@ header{background:var(--navy);color:#fff}
 .times>div{border:2px solid var(--sky);border-radius:10px;padding:20px}
 .times p{margin-top:8px;color:var(--mist)}
 .steps li{background:#fff;border-radius:10px;padding:24px}
-.steps b.n{display:block;font-size:44px;line-height:1;color:var(--orange)}
+.steps b.n{display:block;font-size:44px;line-height:1;color:#B44D00}
 .steps h3{margin-top:8px}
 .steps p{color:var(--slate);margin-top:4px}
 #contact{background:var(--orange);color:var(--navy);padding:80px 0;text-align:center}
